@@ -1,0 +1,67 @@
+{
+    "extensions.autoCheckUpdates": false,
+    "update.enableWindowsBackgroundUpdates": false,
+    "extensions.autoUpdate": false,
+    "update.showReleaseNotes": false,
+    "update.mode": "none",
+
+    "debug.inlineValues": "on",
+    "debug.autoExpandLazyVariables": "on",
+    "debug.terminal.clearBeforeReusing": false,
+
+    "editor.minimap.enabled": false,
+    "terminal.integrated.cursorStyle": "line",
+    "terminal.integrated.cursorBlinking": false,
+    "terminal.integrated.smoothScrolling": true,
+    "workbench.startupEditor": "none",
+    "files.autoSave": "afterDelay",
+    "explorer.autoReveal": false,
+    "explorer.compactFolders": false,
+
+    "git.autoRepositoryDetection": "subFolders",
+
+    "editor.detectIndentation": false,
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+
+    "window.menuBarVisibility": "classic",
+    "editor.smoothScrolling": true,
+
+    "workbench.colorTheme": "Atom One Dark",
+    "editor.tokenColorCustomizations": {
+        "[Atom One Dark]": {
+            "numbers": "#56B6C2"
+        }
+    },
+
+    //Setting up Pylance and code analysis.
+    "python.languageServer": "Pylance",
+    "python.analysis.typeCheckingMode": "off",
+    "python.analysis.diagnosticMode": "openFilesOnly",
+    "python.analysis.autoSearchPaths": true,
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.importFormat": "absolute",
+    "python.analysis.inlayHints.variableTypes": true,
+    "python.analysis.inlayHints.functionReturnTypes": true,
+    // "python.analysis.enablePytestSupport": true,
+    "python.analysis.indexing": true,
+
+    "editor.occurrencesHighlight": "off",
+    "editor.renderWhitespace": "none",
+    "workbench.editor.closeOnFileDelete": true,
+    "editor.quickSuggestions": {
+        "other": true,
+        "comments": false,
+        "strings": false
+    },
+    "editor.suggestOnTriggerCharacters": true,
+    "terminal.integrated.fontSize": 14,
+    "editor.fontSize": 15,
+    "terminal.integrated.copyOnSelection": true,
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.cursorBlinking": "expand",
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.black-formatter"
+    },
+    "workbench.iconTheme": "bearded-icons"
+}
